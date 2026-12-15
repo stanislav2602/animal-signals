@@ -1,0 +1,315 @@
+{
+  "species": [
+    {
+      "id": "cat",
+      "name": "Кошка",
+      "description": "Домашняя кошка — мяуканье, шипение, положение ушей и хвоста."
+    },
+    {
+      "id": "dog",
+      "name": "Собака",
+      "description": "Домашняя собака — лай, рычание, поза хвоста и приглашение к игре."
+    },
+    {
+      "id": "parrot",
+      "name": "Попугай",
+      "description": "Домашний попугай — крики, подражание словам, положение перьев и движения головы."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src_cat_wiki",
+      "title": "Википедия: коммуникация кошек",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%88%D0%BA%D0%B0",
+      "excerpt": "Обзор звуков и телесных сигналов кошки; в статье есть разделы о поведении и общении.",
+      "year": null
+    },
+    {
+      "id": "src_dog_wiki",
+      "title": "Википедия: собака (поведение)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B1%D0%B0%D0%BA%D0%B0",
+      "excerpt": "Общее описание поведения собаки, в том числе вокализация и язык тела.",
+      "year": null
+    },
+    {
+      "id": "src_parrot_wiki",
+      "title": "Википедия: попугаи",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BF%D1%83%D0%B3%D0%B0%D0%B9",
+      "excerpt": "Обзор поведения попугаев: вокализация, общение с человеком, признаки стресса и комфорта.",
+      "year": null
+    },
+    {
+      "id": "src_cat_vocal",
+      "title": "Википедия: мяуканье",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%8F%D1%83%D0%BA%D0%B0%D0%BD%D1%8C%D0%B5",
+      "excerpt": "Мяуканье как форма коммуникации с человеком и в других контекстах.",
+      "year": null
+    },
+    {
+      "id": "src_dog_tail",
+      "title": "Википедия: хвост (значение у собак)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B2%D0%BE%D1%81%D1%82",
+      "excerpt": "Положение хвоста часто используют в этологии как один из индикаторов состояния.",
+      "year": null
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "i_cat_purr_relax",
+      "title": "Возможное расслабление или позитивный контакт",
+      "body": "Мурлыканье у кошек часто сочетают с спокойной обстановкой и контактом с человеком. Это не единственная причина, но такой паттерн встречается часто. Наблюдайте за остальными сигналами тела."
+    },
+    {
+      "id": "i_cat_hiss_defense",
+      "title": "Возможная оборонительная дистанция",
+      "body": "Шипение и отведённые уши могут указывать на желание увеличить дистанцию или избежать контакта. Лучше не настаивать на взаимодействии и убрать раздражитель."
+    },
+    {
+      "id": "i_cat_meow_attention",
+      "title": "Возможный запрос внимания или ресурса",
+      "body": "Настойчивое мяуканье у домашних кошек нередко связано с обращением к человеку (корм, дверь, внимание). Уточните контекст: время кормления, привычки питомца."
+    },
+    {
+      "id": "i_cat_tail_puffy",
+      "title": "Возможное возбуждение или стресс",
+      "body": "Распушенный хвост у кошки иногда сопровождает сильное возбуждение или пугающую ситуацию. Оцените обстановку и дайте животному возможность успокоиться."
+    },
+    {
+      "id": "i_dog_play_bow",
+      "title": "Возможное приглашение к игре",
+      "body": "Поза с опущенной передней частью тела («поклон») у собак часто интерпретируют как игровое приглашение. Смотрите на мягкость движений и отсутствие жёсткого рычания."
+    },
+    {
+      "id": "i_dog_growl_warning",
+      "title": "Возможное предупреждение",
+      "body": "Рычание может сигнализировать о дискомфорте или желании, чтобы отступили. Не наказывайте за сигнал — лучше убрать причину стресса и обеспечить дистанцию."
+    },
+    {
+      "id": "i_dog_tail_wag_caution",
+      "title": "Возможное возбуждение (не всегда «радость»)",
+      "body": "Взмах хвостом не всегда означает дружелюбие: при напряжённом теле это может быть возбуждение или конфликтная мотивация. Смотрите на корпус, уши и контекст."
+    },
+    {
+      "id": "i_dog_bark_alert",
+      "title": "Возможная сигнализация о событии",
+      "body": "Лай часто реагирует на звук, движение у двери или появление незнакомца. Это может быть предупреждение «что-то происходит», а не агрессия сама по себе."
+    },
+    {
+      "id": "i_dog_food_excitement",
+      "title": "Возможное ожидание кормления или возбуждение у миски",
+      "body": "Живые движения (бег, прыжки) у миски или перед кормлением у собак часто связывают с предвкушением еды и повышенным возбуждением. Убедитесь, что нет признаков агрессии при защите ресурса."
+    },
+    {
+      "id": "i_parrot_scream_alarm",
+      "title": "Возможная тревога или раздражение",
+      "body": "Громкие крики у попугаев часто связывают с испугом, скукой или нежеланным контактом. Проверьте шум, незнакомцев и достаточно ли стимуляции в безопасной обстановке."
+    },
+    {
+      "id": "i_parrot_talk_contact",
+      "title": "Возможное обращение к человеку",
+      "body": "Повтор слов и звуков нередко используют для контакта с хозяином или привлечения внимания. Это не «разговор как у человека», а привычный для вида способ коммуникации."
+    },
+    {
+      "id": "i_parrot_fluff_stress",
+      "title": "Возможный стресс или дискомфорт",
+      "body": "Взъерошенные или плотно прижатые перья, сопряжённые с напряжёнными движениями, иногда указывают на стресс. Уменьшите раздражители и дайте птице дистанцию."
+    },
+    {
+      "id": "i_cat_slow_blink",
+      "title": "Возможный сигнал спокойствия или доверия",
+      "body": "Медленное прищуривание у кошек иногда трактуют как «кошачий поцелуй» — признак снижения напряжения в контакте. Не пугайте животное резкими движениями."
+    },
+    {
+      "id": "i_dog_wag_friendly",
+      "title": "Возможное дружелюбное возбуждение",
+      "body": "Мягкое виляние хвостом у расслабленной собаки часто сочетают с радостью при встрече. Оцените общий тонус тела, а не только хвост."
+    },
+    {
+      "id": "i_parrot_preen_calm",
+      "title": "Возможное спокойствие и уход за собой",
+      "body": "Спокойное чистка перьев в тихой обстановке часто сочетают с чувством безопасности. Следите, чтобы не было других признаков болезни или агрессии."
+    }
+  ],
+  "rules": [
+    {
+      "id": "r_cat_purr_1",
+      "species_id": "cat",
+      "keywords": ["мурлычет", "мурчит", "мурчание"],
+      "context_tags": ["колени", "гладят", "спокойно"],
+      "interpretation_id": "i_cat_purr_relax",
+      "base_weight": 1.0,
+      "source_ids": ["src_cat_wiki", "src_cat_vocal"]
+    },
+    {
+      "id": "r_cat_hiss_1",
+      "species_id": "cat",
+      "keywords": ["шипит", "шипение", "рычит"],
+      "context_tags": ["незнакомый", "ветеринар", "ветклиника", "клиника", "стресс"],
+      "interpretation_id": "i_cat_hiss_defense",
+      "base_weight": 1.1,
+      "source_ids": ["src_cat_wiki"]
+    },
+    {
+      "id": "r_cat_hiss_ears",
+      "species_id": "cat",
+      "keywords": ["уши", "назад", "прижаты"],
+      "context_tags": ["рука", "трогать"],
+      "interpretation_id": "i_cat_hiss_defense",
+      "base_weight": 1.0,
+      "source_ids": ["src_cat_wiki"]
+    },
+    {
+      "id": "r_cat_meow_1",
+      "species_id": "cat",
+      "keywords": ["мяукает", "мяу", "мяуканье"],
+      "context_tags": ["кухня", "корм", "дверь"],
+      "interpretation_id": "i_cat_meow_attention",
+      "base_weight": 1.0,
+      "source_ids": ["src_cat_vocal"]
+    },
+    {
+      "id": "r_cat_tail_1",
+      "species_id": "cat",
+      "keywords": ["хвост", "распушен", "дуга"],
+      "context_tags": ["громко", "незнакомый"],
+      "interpretation_id": "i_cat_tail_puffy",
+      "base_weight": 1.0,
+      "source_ids": ["src_cat_wiki"]
+    },
+    {
+      "id": "r_dog_play_1",
+      "species_id": "dog",
+      "keywords": ["лапа", "опущена", "поклон", "игра"],
+      "context_tags": ["двор", "игрушка"],
+      "interpretation_id": "i_dog_play_bow",
+      "base_weight": 1.1,
+      "source_ids": ["src_dog_wiki"]
+    },
+    {
+      "id": "r_dog_growl_1",
+      "species_id": "dog",
+      "keywords": ["рычит", "рычание", "оскал"],
+      "context_tags": ["еда", "кость", "трогать"],
+      "interpretation_id": "i_dog_growl_warning",
+      "base_weight": 1.1,
+      "source_ids": ["src_dog_wiki"]
+    },
+    {
+      "id": "r_dog_tail_1",
+      "species_id": "dog",
+      "keywords": ["хвост", "виляет", "взмах"],
+      "context_tags": ["напряжён", "жёсткий"],
+      "interpretation_id": "i_dog_tail_wag_caution",
+      "base_weight": 1.0,
+      "source_ids": ["src_dog_tail", "src_dog_wiki"]
+    },
+    {
+      "id": "r_dog_bark_1",
+      "species_id": "dog",
+      "keywords": ["лает", "лай", "гав"],
+      "context_tags": ["дверь", "звонок", "незнакомый"],
+      "interpretation_id": "i_dog_bark_alert",
+      "base_weight": 1.0,
+      "source_ids": ["src_dog_wiki"]
+    },
+    {
+      "id": "r_dog_food_1",
+      "species_id": "dog",
+      "keywords": ["бегает", "прыгает", "скачет", "виляет", "возбужден"],
+      "context_tags": ["миска", "еда", "корм", "кормление", "кухня", "видит"],
+      "interpretation_id": "i_dog_food_excitement",
+      "base_weight": 1.1,
+      "source_ids": ["src_dog_wiki"]
+    },
+    {
+      "id": "r_dog_play_run",
+      "species_id": "dog",
+      "keywords": ["бегает", "прыгает", "игра", "играет"],
+      "context_tags": ["двор", "игрушка", "хозяин"],
+      "interpretation_id": "i_dog_play_bow",
+      "base_weight": 1.0,
+      "source_ids": ["src_dog_wiki"]
+    },
+    {
+      "id": "r_parrot_scream_1",
+      "species_id": "parrot",
+      "keywords": ["кричит", "орет", "визжит", "громко", "крик"],
+      "context_tags": ["гость", "незнакомый", "шум", "ночь", "темно"],
+      "interpretation_id": "i_parrot_scream_alarm",
+      "base_weight": 1.1,
+      "source_ids": ["src_parrot_wiki"]
+    },
+    {
+      "id": "r_parrot_talk_1",
+      "species_id": "parrot",
+      "keywords": ["повторяет", "говорит", "привет", "здравствуй", "слова"],
+      "context_tags": ["хозяин", "учит", "разговор", "внимание"],
+      "interpretation_id": "i_parrot_talk_contact",
+      "base_weight": 1.0,
+      "source_ids": ["src_parrot_wiki"]
+    },
+    {
+      "id": "r_parrot_fluff_1",
+      "species_id": "parrot",
+      "keywords": ["перья", "взъерошен", "прижал", "напряжен"],
+      "context_tags": ["гости", "кошка", "собака", "трогать"],
+      "interpretation_id": "i_parrot_fluff_stress",
+      "base_weight": 1.0,
+      "source_ids": ["src_parrot_wiki"]
+    },
+    {
+      "id": "r_cat_blink_1",
+      "species_id": "cat",
+      "keywords": ["прищуривается", "медленно", "моргает", "глаза"],
+      "context_tags": ["смотрит", "хозяин", "спокойно"],
+      "interpretation_id": "i_cat_slow_blink",
+      "base_weight": 1.0,
+      "source_ids": ["src_cat_wiki"]
+    },
+    {
+      "id": "r_cat_knead_1",
+      "species_id": "cat",
+      "keywords": ["месит", "лапами", "когти", "плед"],
+      "context_tags": ["колени", "диван", "спокойно"],
+      "interpretation_id": "i_cat_purr_relax",
+      "base_weight": 1.0,
+      "source_ids": ["src_cat_wiki"]
+    },
+    {
+      "id": "r_dog_wag_happy_1",
+      "species_id": "dog",
+      "keywords": ["виляет", "хвостом", "радость", "встреча"],
+      "context_tags": ["хозяин", "дверь", "гулять"],
+      "interpretation_id": "i_dog_wag_friendly",
+      "base_weight": 1.0,
+      "source_ids": ["src_dog_tail", "src_dog_wiki"]
+    },
+    {
+      "id": "r_dog_whine_1",
+      "species_id": "dog",
+      "keywords": ["скулит", "скуление", "воет"],
+      "context_tags": ["один", "тоска", "дверь"],
+      "interpretation_id": "i_dog_bark_alert",
+      "base_weight": 0.9,
+      "source_ids": ["src_dog_wiki"]
+    },
+    {
+      "id": "r_parrot_preen_1",
+      "species_id": "parrot",
+      "keywords": ["чистит", "клюв", "перья", "ухаживает"],
+      "context_tags": ["клетка", "тишина", "спокойно", "ветка"],
+      "interpretation_id": "i_parrot_preen_calm",
+      "base_weight": 1.0,
+      "source_ids": ["src_parrot_wiki"]
+    },
+    {
+      "id": "r_parrot_headbob_1",
+      "species_id": "parrot",
+      "keywords": ["качает", "головой", "кивок"],
+      "context_tags": ["игрушка", "хозяин", "радость"],
+      "interpretation_id": "i_parrot_talk_contact",
+      "base_weight": 0.95,
+      "source_ids": ["src_parrot_wiki"]
+    }
+  ]
+}

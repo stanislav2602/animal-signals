@@ -1,0 +1,44 @@
+# Python
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+
+# Локальная БД и данные рантайма
+backend/data/
+*.db
+*.db-journal
+*.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+
+# Логи и кэши
+*.log
+npm-debug.log*
+.yarn/
+.pnp.*
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Cursor / агент 
+.cursor/
+.claude/
