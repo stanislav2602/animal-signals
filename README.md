@@ -89,14 +89,6 @@ cd backend && source .venv/bin/activate && pytest -q
 
 ---
 
-## Ограничения
-
-- Описаны не все сигналы в природе — только примеры из JSON.  
-- Совпадение по **словам** в тексте, без аудио и без онлайн-поиска.  
-- Трактовки осторожные («возможная …»), не ветеринарный диагноз.
-
----
-
 ## Решения
 
 - Python + FastAPI + SQLite; Vue 3 + Vite; стили Pico CSS из npm (без CDN).  
@@ -113,10 +105,3 @@ cd backend && source .venv/bin/activate && pytest -q
 ![](screenshots/3.png)
 
 ---
-
-## Материалы к сдаче
-
-| Артефакт | Путь |
-|----------|------|
-| Скриншоты (исходники) | `screenshots/` |
-| История работы с AI | [docs/AI_HISTORY.md](docs/AI_HISTORY.md) |
