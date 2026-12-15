@@ -103,10 +103,3 @@ cd backend && source .venv/bin/activate && pytest -q
 - Один сценарий демо: `./run_demo.sh` отдаёт собранный фронт с backend.
 
 ---
-
-## Материалы к сдаче
-
-| Артефакт | Путь |
-|----------|------|
-| Скриншоты работы | `screenshots/` |
-| История работы с AI | [docs/AI_HISTORY.md](docs/AI_HISTORY.md) |
